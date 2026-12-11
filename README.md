@@ -20,7 +20,7 @@ building, signing, and submission, see
 
 | Peer dependency | Supported range |
 |---|---|
-| `@aptos-labs/ts-sdk` | `^8.0.0` |
+| `@aptos-labs/ts-sdk` | `^8.0.2` |
 | `@aptos-labs/aptos-dynamic-transaction-composer` | `^0.1.8` |
 
 Node.js 18+ required.

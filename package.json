@@ -63,6 +63,6 @@
 	},
 	"peerDependencies": {
 		"@aptos-labs/aptos-dynamic-transaction-composer": "^0.1.8",
-		"@aptos-labs/ts-sdk": "^8.0.0"
+		"@aptos-labs/ts-sdk": "^8.0.2"
 	}
 }
